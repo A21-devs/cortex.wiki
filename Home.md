@@ -20,10 +20,13 @@ Cortex runs as an Obsidian plugin, or as **Cortex Desktop**, a standalone Window
 4. [Agents](Agents): what they do, what they cost, and how to check their work.
 5. [Privacy and safety](Privacy-and-safety): what is read, what is sent, and what never leaves your computer.
 6. [FAQ](FAQ)
+7. [Roadmap](Roadmap): what shipped, what's next, and ideas.
 
 ## Links
 
 - [Latest release](https://github.com/A21-devs/cortex/releases/latest)
+- [Ask a question in Discussions](https://github.com/A21-devs/cortex/discussions/categories/q-a)
 - [Report a bug](https://github.com/A21-devs/cortex/issues/new/choose)
+- [Getting help (SUPPORT.md)](https://github.com/A21-devs/cortex/blob/main/SUPPORT.md)
 - [Building from source](https://github.com/A21-devs/cortex/blob/main/docs/DEVELOPMENT.md)
 - [Full design spec (CORTEX-UX.md)](https://github.com/A21-devs/cortex/blob/main/docs/CORTEX-UX.md)
