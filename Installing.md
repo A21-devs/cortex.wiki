@@ -7,7 +7,7 @@ Everything is on the [latest release](https://github.com/A21-devs/cortex/release
 Needs Obsidian 1.12 or newer on desktop. Cortex is built and tested on Windows.
 
 1. Download `cortex-<version>.zip`.
-2. Unzip it into your vault's `.obsidian/plugins/` folder. You should end up with `.obsidian/plugins/cortex/main.js`, `manifest.json`, `styles.css` and `cortex-runner.js`.
+2. Unzip it into your vault's `.obsidian/plugins/` folder. The zip already has a `cortex` folder inside, so you should end up with `.obsidian/plugins/cortex/main.js`, `manifest.json`, `styles.css` and `cortex-runner.js`. If you use Windows' **Extract All**, change the destination box so it ends in `.obsidian\plugins`; by default it adds a `cortex-<version>` folder and Obsidian won't find the plugin.
 3. Reload Obsidian and open **Settings › Community plugins**. If it asks, choose **Turn on community plugins** first, then switch Cortex on.
 4. Click the Cortex icon in the left ribbon (Open Cortex).
 
@@ -22,7 +22,7 @@ Cortex isn't in Obsidian's Community plugins browser yet. To update, download th
 A full-window app for Windows 10 and 11 (x64) that runs the same code outside Obsidian.
 
 1. Download `Cortex-Desktop-<version>-win-x64.zip`.
-2. Unzip it anywhere and run `Cortex.exe`.
+2. Unzip it anywhere (about 165 MB) and run `Cortex.exe` from the `Cortex-win32-x64` folder inside. Extract All puts that in one more folder named after the zip.
 3. It opens the `Obsidian Vault` folder in your Documents if that is a vault. Otherwise it asks you to choose your vault folder. You can change it later in Settings › Cortex Desktop.
 
 The app isn't code-signed yet, so Windows SmartScreen may warn the first time. Click **More info › Run anyway**.
