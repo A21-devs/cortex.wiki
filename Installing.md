@@ -21,9 +21,18 @@ Cortex isn't in Obsidian's Community plugins browser yet. To update, download th
 
 A full-window app for Windows 10 and 11 (x64) that runs the same code outside Obsidian.
 
+**With the installer (easiest)**
+
+1. Download `Cortex-Setup-<version>.exe` (about 120 MB) from the [latest release](https://github.com/A21-devs/cortex/releases/latest).
+2. Run it. It installs for your Windows user only, so no admin is needed, and you can pick the folder. It adds Cortex to the Start menu and the desktop.
+3. To remove it later: Settings › Apps › Cortex › Uninstall. Your vault and Cortex's settings in `%APPDATA%\Cortex` are left alone.
+
+**Without installing**
+
 1. Download `Cortex-Desktop-<version>-win-x64.zip`.
 2. Unzip it anywhere (about 165 MB) and run `Cortex.exe` from the `Cortex-win32-x64` folder inside. Extract All puts that in one more folder named after the zip.
-3. It opens the `Obsidian Vault` folder in your Documents if that is a vault. Otherwise it asks you to choose your vault folder. You can change it later in Settings › Cortex Desktop.
+
+**Either way:** it opens the `Obsidian Vault` folder in your Documents if that is a vault. Otherwise it asks you to choose your vault folder. You can change it later in Settings › Cortex Desktop.
 
 The app isn't code-signed yet, so Windows SmartScreen may warn the first time. Click **More info › Run anyway**.
 
